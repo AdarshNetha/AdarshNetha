@@ -8,10 +8,10 @@
 
 ## 🔗 Connect with Me
 
-🌐 **Portfolio:** https://kotaadarshportfolio.netlify.app/␠␠  
-💼 **LinkedIn:** https://www.linkedin.com/in/kota-adarsh␠␠  
-📄 **Resume:** https://1drv.ms/b/c/b10110fa0ede9ce1/IQDA_3cVNbDvTrI-WU1X03tLAevUXVxjsnBEjK_fKbZybT4?e=bvZxcV␠␠  
-📧 **Email:** abhiadarshnetha849@gmail.com␠␠  
+🌐 **Portfolio:** https://kotaadarshportfolio.netlify.app/  
+💼 **LinkedIn:** https://www.linkedin.com/in/kota-adarsh  
+📄 **Resume:** https://1drv.ms/b/c/b10110fa0ede9ce1/IQDA_3cVNbDvTrI-WU1X03tLAevUXVxjsnBEjK_fKbZybT4?e=bvZxcV  
+📧 **Email:** abhiadarshnetha849@gmail.com  
 
 ---
 
