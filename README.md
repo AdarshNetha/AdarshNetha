@@ -1,16 +1,26 @@
-## Hi there 👋
+# 👋 Hi, I'm Kota Adarsh
 
-<!--
-**AdarshNetha/AdarshNetha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE Graduate  
+💻 Java Full Stack Developer  
+🚀 Passionate about Backend, Spring Boot & Web Development  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔗 Connect with Me
+
+🌐 **Portfolio:** https://kotaadarshportfolio.netlify.app/ 
+💼 **LinkedIn:** https://www.linkedin.com/in/kota-adarsh  
+📄 **Resume:** https://1drv.ms/b/c/b10110fa0ede9ce1/IQDA_3cVNbDvTrI-WU1X03tLAevUXVxjsnBEjK_fKbZybT4?e=bvZxcV
+📧 **Email:** abhiadarshnetha849@gmail.com 
+
+---
+
+## 🛠 Skills
+- Java | Spring Boot | Hibernate | JDBC
+- HTML | CSS | JavaScript | React
+- MySQL | PostgreSQL
+- Git & GitHub
+
+---
+
+⭐ *Thank you for visiting my profile!*
