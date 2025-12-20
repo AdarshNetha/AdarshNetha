@@ -17,8 +17,8 @@
 
 
 ## 🛠 Skills
-- Java | Spring Boot | Hibernate | JDBC
-- HTML | CSS | JavaScript | React
+- Java | Spring Boot | Servlet | Hibernate | JDBC
+- HTML | CSS | JavaScript 
 - MySQL | PostgreSQL
 - Git & GitHub
 
