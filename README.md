@@ -17,7 +17,7 @@
 ## 🔗 Connect with Me
 🌐 **Portfolio:** https://kotaadarshportfolio.netlify.app  
 💼 **LinkedIn:** https://www.linkedin.com/in/kota-adarsh  
-📄 **Resume:**   https://1drv.ms/b/c/b10110fa0ede9ce1/IQDh-WRwpfRuSJUabaZ8cXvOAVU9YSDs6M7S_CH0vbedHlY?e=qz4jps
+📄 **Resume:**   https://1drv.ms/b/c/b10110fa0ede9ce1/IQDh-WRwpfRuSJUabaZ8cXvOAVU9YSDs6M7S_CH0vbedHlY?e=qz4jps  
 📧 **Email:** abhiadarshnetha849@gmail.com  
 
 ---
